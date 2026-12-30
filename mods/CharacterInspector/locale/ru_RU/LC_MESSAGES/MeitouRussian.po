@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Enable the inspector window and its controls."
+msgstr "Включите окно инспектора и его элементы управления."
+
+msgid "Inventory button"
+msgstr "Кнопка инвентаря"
+
+msgid "Show the STATS button in character inventories."
+msgstr "Покажите кнопку STATS в списках символов."
+
+msgid "Detailed log"
+msgstr "Детальный журнал"
+
+msgid "Log the inventory button, the inspected character and the window's changes."
+msgstr "Зарегистрируйте кнопку инвентаризации, проверяемый символ и изменения окна."
+
+msgid "Click a body part"
+msgstr "Нажмите на часть тела"
+
+msgid "No body parts."
+msgstr "Никаких частей тела."
+
+msgid "Armour on this part"
+msgstr "Броня с этой стороны"
+
+msgid "None - unprotected"
+msgstr "Ни один - незащищенный"
+
+msgid "Mitigation ~%.0f%%"
+msgstr "Смягчение ~%.0f%%"
+
+msgid "Pierce %s"
+msgstr "Пирс %s"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Character Inspector"
+msgstr "Инспектор по характеру"

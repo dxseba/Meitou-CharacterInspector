@@ -21,6 +21,7 @@ public sealed class CharacterInspectorMod : IMod
     /// </summary>
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         string? original = OriginalFolder.Find(context);
         if (original is not null)
         {
